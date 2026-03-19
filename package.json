@@ -1,0 +1,9 @@
+{
+  "name": "buddyboy",
+  "private": true,
+  "scripts": {
+    "serve:game": "node server/static-server.js",
+    "serve:ann": "node server/static-server.js",
+    "serve:api": "node server/leaderboard-server.js"
+  }
+}
